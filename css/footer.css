@@ -1,0 +1,358 @@
+/* Site footer ---------------------------------------------- */
+
+.site-footer {
+  position: relative;
+
+  width: 100%;
+
+  color: rgba(255, 250, 241, 0.82);
+
+  background-color: #21170f;
+
+  border-top:
+    1px solid rgba(226, 183, 101, 0.3);
+}
+
+
+/* Main footer layout --------------------------------------- */
+
+.site-footer-main {
+  width: 100%;
+  max-width: var(--page-max-width);
+
+  margin: 0 auto;
+  padding:
+    clamp(3.5rem, 7vw, 5.5rem)
+    clamp(1.25rem, 5vw, 5rem);
+
+  display: grid;
+  grid-template-columns:
+    minmax(280px, 1.5fr)
+    minmax(140px, 0.65fr)
+    minmax(210px, 0.85fr);
+
+  gap:
+    clamp(2.5rem, 6vw, 6rem);
+}
+
+
+/* Footer brand --------------------------------------------- */
+
+.site-footer-brand {
+  max-width: 480px;
+}
+
+.site-footer-name {
+  display: inline-block;
+
+  color: var(--colour-text-light);
+
+  font-family: var(--font-heading);
+
+  font-size:
+    clamp(2.1rem, 4vw, 3.2rem);
+
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1;
+
+  text-decoration: none;
+
+  transition:
+    color 0.2s ease;
+}
+
+.site-footer-name:hover,
+.site-footer-name:focus-visible {
+  color: var(--colour-ale-light);
+}
+
+.site-footer-name:focus-visible {
+  outline:
+    2px solid var(--colour-ale-light);
+
+  outline-offset: 5px;
+}
+
+.site-footer-location {
+  margin-top: 0.65rem;
+
+  color: var(--colour-ale-light);
+
+  font-family: var(--font-body);
+
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.17em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.site-footer-description {
+  max-width: 460px;
+
+  margin-top: 1.25rem;
+
+  color: rgba(255, 250, 241, 0.68);
+
+  font-family: var(--font-body);
+
+  font-size: 0.98rem;
+  line-height: 1.7;
+}
+
+
+/* Footer headings ------------------------------------------ */
+
+.site-footer-heading {
+  margin-bottom: 1.15rem;
+
+  color: var(--colour-text-light);
+
+  font-family: var(--font-heading);
+
+  font-size: 1.35rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+
+/* Footer navigation ---------------------------------------- */
+
+.site-footer-links {
+  display: flex;
+  flex-direction: column;
+
+  gap: 0.72rem;
+}
+
+.site-footer-links a {
+  position: relative;
+
+  display: inline-block;
+
+  color: rgba(255, 250, 241, 0.72);
+
+  font-family: var(--font-body);
+
+  font-size: 0.96rem;
+  font-weight: 500;
+  line-height: 1.4;
+  text-decoration: none;
+
+  transition:
+    color 0.2s ease;
+}
+
+.site-footer-links a::after {
+  content: "";
+
+  position: absolute;
+
+  right: 0;
+  bottom: -3px;
+  left: 0;
+
+  height: 1px;
+
+  background-color: var(--colour-ale-light);
+
+  transform: scaleX(0);
+  transform-origin: left;
+
+  transition:
+    transform 0.2s ease;
+}
+
+.site-footer-links a:hover,
+.site-footer-links a:focus-visible {
+  color: var(--colour-ale-light);
+}
+
+.site-footer-links a:hover::after,
+.site-footer-links a:focus-visible::after {
+  transform: scaleX(1);
+}
+
+.site-footer-links a:focus-visible {
+  outline:
+    2px solid var(--colour-ale-light);
+
+  outline-offset: 5px;
+}
+
+
+/* Visit information ---------------------------------------- */
+
+.site-footer-visit p:not(.site-footer-heading) {
+  color: rgba(255, 250, 241, 0.68);
+
+  font-family: var(--font-body);
+
+  font-size: 0.96rem;
+  line-height: 1.65;
+}
+
+.site-footer-contact-link {
+  position: relative;
+
+  margin-top: 1.15rem;
+
+  display: inline-block;
+
+  color: var(--colour-ale-light);
+
+  font-family: var(--font-body);
+
+  font-size: 0.92rem;
+  font-weight: 600;
+  line-height: 1.5;
+  text-decoration: none;
+}
+
+.site-footer-contact-link::after {
+  content: "";
+
+  position: absolute;
+
+  right: 0;
+  bottom: -3px;
+  left: 0;
+
+  height: 1px;
+
+  background-color: currentColor;
+
+  transform: scaleX(0);
+  transform-origin: left;
+
+  transition:
+    transform 0.2s ease;
+}
+
+.site-footer-contact-link:hover::after,
+.site-footer-contact-link:focus-visible::after {
+  transform: scaleX(1);
+}
+
+.site-footer-contact-link:focus-visible {
+  outline:
+    2px solid var(--colour-ale-light);
+
+  outline-offset: 5px;
+}
+
+
+/* Footer bottom bar ---------------------------------------- */
+
+.site-footer-bottom {
+  width: 100%;
+
+  background-color: #190f0a;
+
+  border-top:
+    1px solid rgba(255, 255, 255, 0.09);
+}
+
+.site-footer-bottom-wrapper {
+  width: 100%;
+  max-width: var(--page-max-width);
+
+  margin: 0 auto;
+  padding:
+    1.15rem
+    clamp(1.25rem, 5vw, 5rem);
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  gap: 1rem;
+}
+
+.site-footer-bottom p {
+  color: rgba(255, 250, 241, 0.5);
+
+  font-family: var(--font-body);
+
+  font-size: 0.78rem;
+  line-height: 1.5;
+}
+
+
+/* Tablet --------------------------------------------------- */
+
+@media only screen and (max-width: 850px) {
+  .site-footer-main {
+    grid-template-columns:
+      minmax(0, 1.35fr)
+      minmax(150px, 0.65fr);
+  }
+
+  .site-footer-visit {
+    grid-column: 1 / -1;
+
+    padding-top: 2rem;
+
+    border-top:
+      1px solid rgba(255, 255, 255, 0.1);
+  }
+}
+
+
+/* Mobile --------------------------------------------------- */
+
+@media only screen and (max-width: 600px) {
+  .site-footer-main {
+    padding:
+      3.5rem
+      1.25rem;
+
+    grid-template-columns: 1fr;
+
+    gap: 2.5rem;
+  }
+
+  .site-footer-brand {
+    max-width: none;
+  }
+
+  .site-footer-name {
+    font-size: 2.45rem;
+  }
+
+  .site-footer-navigation,
+  .site-footer-visit {
+    padding-top: 2rem;
+
+    border-top:
+      1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .site-footer-visit {
+    grid-column: auto;
+  }
+
+  .site-footer-bottom-wrapper {
+    padding:
+      1.15rem
+      1.25rem;
+
+    flex-direction: column;
+    align-items: flex-start;
+
+    gap: 0.35rem;
+  }
+}
+
+
+/* Reduced motion ------------------------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+  .site-footer-name,
+  .site-footer-links a,
+  .site-footer-links a::after,
+  .site-footer-contact-link::after {
+    transition: none;
+  }
+}

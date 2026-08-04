@@ -1,0 +1,626 @@
+/* Contact page --------------------------------------------- */
+
+.contact-page {
+  width: 100%;
+
+  min-height:
+    calc(100vh - var(--navbar-height));
+
+  background-color: #bda181;
+}
+
+
+/* Contact page introduction -------------------------------- */
+
+.contact-introduction {
+  position: relative;
+
+  width: 100%;
+
+  padding:
+    clamp(5rem, 10vw, 8.5rem)
+    clamp(1.25rem, 5vw, 5rem);
+
+  color: var(--colour-text-light);
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(31, 20, 13, 0.98) 0%,
+      rgba(61, 41, 27, 0.97) 55%,
+      rgba(84, 57, 38, 0.96) 100%
+    );
+
+  border-bottom:
+    1px solid rgba(226, 183, 101, 0.25);
+
+  overflow: hidden;
+}
+
+
+/* Decorative introduction details ------------------------- */
+
+.contact-introduction::before {
+  content: "";
+
+  position: absolute;
+
+  top: -210px;
+  right: -160px;
+
+  width: 470px;
+  height: 470px;
+
+  border:
+    1px solid rgba(226, 183, 101, 0.16);
+
+  border-radius: 50%;
+
+  pointer-events: none;
+}
+
+.contact-introduction::after {
+  content: "";
+
+  position: absolute;
+
+  right: 70px;
+  bottom: -260px;
+
+  width: 390px;
+  height: 390px;
+
+  border:
+    1px solid rgba(226, 183, 101, 0.1);
+
+  border-radius: 50%;
+
+  pointer-events: none;
+}
+
+
+/* Introduction content ------------------------------------- */
+
+.contact-introduction-inner {
+  position: relative;
+  z-index: 1;
+
+  width: 100%;
+  max-width: 1250px;
+
+  margin: 0 auto;
+}
+
+.contact-page-label {
+  margin-bottom: 1rem;
+
+  color: var(--colour-ale-light);
+
+  font-family: var(--font-body);
+
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.contact-introduction h1 {
+  max-width: 900px;
+
+  color: var(--colour-text-light);
+
+  font-family: var(--font-heading);
+
+  font-size:
+    clamp(3.2rem, 7vw, 6.2rem);
+
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  line-height: 0.98;
+
+  text-wrap: balance;
+}
+
+.contact-page-summary {
+  max-width: 660px;
+
+  margin-top: 1.6rem;
+
+  color: rgba(255, 250, 241, 0.74);
+
+  font-family: var(--font-body);
+
+  font-size:
+    clamp(1.05rem, 1.8vw, 1.2rem);
+
+  line-height: 1.7;
+}
+
+
+/* Contact content area ------------------------------------- */
+
+.contact-content {
+  position: relative;
+
+  width: 100%;
+
+  padding:
+    clamp(4.5rem, 9vw, 8rem)
+    clamp(1.25rem, 5vw, 5rem);
+
+  background:
+    linear-gradient(
+      145deg,
+      #b89b79 0%,
+      #c5ab89 52%,
+      #ac8e6d 100%
+    );
+
+  overflow: hidden;
+}
+
+.contact-content::before {
+  content: "";
+
+  position: absolute;
+
+  bottom: -280px;
+  left: -230px;
+
+  width: 560px;
+  height: 560px;
+
+  border:
+    1px solid rgba(67, 43, 28, 0.13);
+
+  border-radius: 50%;
+
+  pointer-events: none;
+}
+
+.contact-content-inner {
+  position: relative;
+  z-index: 1;
+
+  width: 100%;
+  max-width: 1250px;
+
+  margin: 0 auto;
+}
+
+
+/* Contact section heading ---------------------------------- */
+
+.contact-content-heading {
+  max-width: 720px;
+
+  margin-bottom:
+    clamp(2.5rem, 5vw, 4rem);
+}
+
+.contact-section-label {
+  margin-bottom: 0.8rem;
+
+  color: #6e4321;
+
+  font-family: var(--font-body);
+
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.contact-content-heading h2 {
+  color: #302117;
+
+  font-family: var(--font-heading);
+
+  font-size:
+    clamp(2.6rem, 5vw, 4.3rem);
+
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  line-height: 1;
+
+  text-wrap: balance;
+}
+
+.contact-content-heading > p:last-child {
+  max-width: 620px;
+
+  margin-top: 1.15rem;
+
+  color: rgba(42, 30, 21, 0.78);
+
+  font-family: var(--font-body);
+
+  font-size:
+    clamp(1rem, 1.5vw, 1.08rem);
+
+  line-height: 1.7;
+}
+
+
+/* Contact layout ------------------------------------------- */
+
+.contact-layout {
+  display: grid;
+
+  grid-template-columns:
+    minmax(270px, 0.8fr)
+    minmax(0, 1.5fr);
+
+  align-items: stretch;
+
+  gap:
+    clamp(1.5rem, 4vw, 3rem);
+}
+
+
+/* Contact information panel -------------------------------- */
+
+.contact-information {
+  display: flex;
+  flex-direction: column;
+
+  padding:
+    clamp(1.6rem, 4vw, 2.6rem);
+
+  background-color: #d3bda0;
+
+  border:
+    1px solid rgba(67, 43, 28, 0.18);
+
+  box-shadow:
+    0 18px 36px rgba(44, 29, 19, 0.16);
+}
+
+
+/* Individual contact detail -------------------------------- */
+
+.contact-detail {
+  padding-bottom: 1.8rem;
+
+  border-bottom:
+    1px solid rgba(67, 43, 28, 0.18);
+}
+
+.contact-detail + .contact-detail {
+  padding-top: 1.8rem;
+}
+
+.contact-detail-label {
+  margin-bottom: 0.65rem;
+
+  color: #744619;
+
+  font-family: var(--font-body);
+
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.contact-detail-link {
+  display: inline-block;
+
+  color: #302117;
+
+  font-family: var(--font-heading);
+
+  font-size:
+    clamp(1.7rem, 3vw, 2.2rem);
+
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+
+  text-decoration: none;
+
+  transition:
+    color 180ms ease;
+}
+
+.contact-detail-link:hover {
+  color: #744619;
+}
+
+.contact-detail-link:focus-visible {
+  outline:
+    3px solid #744619;
+
+  outline-offset: 5px;
+}
+
+.contact-detail-note {
+  margin-top: 0.65rem;
+
+  color: rgba(42, 30, 21, 0.7);
+
+  font-family: var(--font-body);
+
+  font-size: 0.92rem;
+  line-height: 1.6;
+}
+
+
+/* Address -------------------------------------------------- */
+
+.contact-address {
+  display: flex;
+  flex-direction: column;
+
+  color: #302117;
+
+  font-family: var(--font-body);
+
+  font-size:
+    clamp(1rem, 1.6vw, 1.08rem);
+
+  font-style: normal;
+  line-height: 1.75;
+}
+
+.contact-address span:first-child {
+  margin-bottom: 0.2rem;
+
+  font-family: var(--font-heading);
+
+  font-size: 1.45rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+
+/* Contact note --------------------------------------------- */
+
+.contact-note {
+  margin-top: auto;
+  padding-top: 1.8rem;
+}
+
+.contact-note-heading {
+  color: #302117;
+
+  font-family: var(--font-heading);
+
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.contact-note > p:not(.contact-note-heading) {
+  margin-top: 0.7rem;
+
+  color: rgba(42, 30, 21, 0.76);
+
+  font-family: var(--font-body);
+
+  font-size: 0.96rem;
+  line-height: 1.65;
+}
+
+.contact-events-link {
+  display: inline-block;
+
+  margin-top: 1.15rem;
+
+  padding:
+    0.75rem
+    1rem;
+
+  color: #fffaf1;
+
+  background-color: #5e371b;
+
+  border:
+    1px solid rgba(255, 250, 241, 0.16);
+
+  font-family: var(--font-body);
+
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  line-height: 1.4;
+  text-decoration: none;
+  text-transform: uppercase;
+
+  transition:
+    background-color 180ms ease,
+    transform 180ms ease;
+}
+
+.contact-events-link:hover {
+  background-color: #744619;
+
+  transform:
+    translateY(-2px);
+}
+
+.contact-events-link:focus-visible {
+  outline:
+    3px solid #744619;
+
+  outline-offset: 4px;
+}
+
+
+/* Map section ---------------------------------------------- */
+
+.contact-map-section {
+  min-width: 0;
+
+  padding:
+    clamp(1rem, 2.5vw, 1.5rem);
+
+  background-color: #d3bda0;
+
+  border:
+    1px solid rgba(67, 43, 28, 0.18);
+
+  box-shadow:
+    0 18px 36px rgba(44, 29, 19, 0.16);
+}
+
+.contact-map-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+
+  gap: 1rem;
+
+  padding:
+    0.25rem
+    0.25rem
+    1rem;
+}
+
+.contact-map-heading .contact-detail-label {
+  margin-bottom: 0;
+}
+
+.contact-map-heading > p:last-child {
+  color: rgba(42, 30, 21, 0.75);
+
+  font-family: var(--font-body);
+
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+
+/* Responsive Google map ------------------------------------ */
+
+.contact-map-wrapper {
+  position: relative;
+
+  width: 100%;
+  min-height: 520px;
+
+  background-color: #806147;
+
+  overflow: hidden;
+}
+
+#google-map {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+  min-height: 520px;
+
+  border: 0;
+}
+
+
+/* Tablet --------------------------------------------------- */
+
+@media only screen and (max-width: 900px) {
+  .contact-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-note {
+    margin-top: 0;
+  }
+
+  .contact-map-wrapper,
+  #google-map {
+    min-height: 460px;
+  }
+}
+
+
+/* Mobile --------------------------------------------------- */
+
+@media only screen and (max-width: 650px) {
+  .contact-introduction {
+    padding:
+      4rem
+      1.25rem;
+  }
+
+  .contact-introduction h1 {
+    font-size:
+      clamp(2.8rem, 13vw, 4rem);
+
+    line-height: 1;
+  }
+
+  .contact-page-summary {
+    font-size: 1.05rem;
+  }
+
+  .contact-content {
+    padding:
+      4rem
+      1.25rem;
+  }
+
+  .contact-information {
+    padding: 1.5rem;
+  }
+
+  .contact-map-section {
+    padding: 0.85rem;
+  }
+
+  .contact-map-heading {
+    flex-direction: column;
+    align-items: flex-start;
+
+    gap: 0.25rem;
+
+    padding:
+      0.25rem
+      0.15rem
+      0.85rem;
+  }
+
+  .contact-map-wrapper,
+  #google-map {
+    min-height: 390px;
+  }
+}
+
+
+/* Very small mobile ---------------------------------------- */
+
+@media only screen and (max-width: 420px) {
+  .contact-introduction {
+    padding:
+      3.5rem
+      1rem;
+  }
+
+  .contact-introduction h1 {
+    font-size:
+      clamp(2.55rem, 13vw, 3.4rem);
+  }
+
+  .contact-content {
+    padding:
+      3.5rem
+      1rem;
+  }
+
+  .contact-information {
+    padding:
+      1.35rem
+      1.2rem;
+  }
+
+  .contact-detail-link {
+    font-size: 1.55rem;
+  }
+
+  .contact-map-wrapper,
+  #google-map {
+    min-height: 340px;
+  }
+}

@@ -2,75 +2,537 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Bridge End Inn Ruabon</title>
-  <link rel="icon" type="image/x-icon" href="./images/fav.png?">
-  <link rel="stylesheet" href="./styles.css" />
-  <script src="https://kit.fontawesome.com/2f8825e073.js" crossorigin="anonymous"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Engagement&display=swap" rel="stylesheet">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <meta
+    name="description"
+    content="The Bridge End Inn is an award-winning, family-run real ale pub in Ruabon, North Wales."
+  >
+
+  <link rel="stylesheet" href="css/styles.css">
+
+  <script src="script.js" defer></script>
+
+  <title>Bridge End Inn | Real Ale Pub in Ruabon</title>
 </head>
+
 <body>
-  <div id="dark-box">
-    <div class="nav-bar-container-vis">
-      <div class="nav-bar">
-        <span class="nav-item"><a class="nav-button" href="index.html"><em>Home</em></a></span>
-        <span class="nav-item"><a class="nav-button" href="events.html"><em>Events</em></a></span>
-        <span class="nav-item"><a class="nav-button" href="photos.html"><em>Photos</em></a></span>
-        <span class="nav-item"><a class="nav-button" href="contactus.html"><em>Contact</em></a></span>
-      </div>
-    </div>
-    <div class="toggle-container">
-      <div class="mobile-nav-toggle" id="mobile-menu">
-        <span class="bar"></span>
-        <span class="bar"></span>
-        <span class="bar"></span>
-      </div>
-    </div> 
-    <div class="mobile-nav-container">
-      <ul class="navbar-m">
-        <li class="nav-m-item"><a href="index.html" class="nav-m-button">Home</a></li>
-        <li class="nav-m-item"><a href="events.html" class="nav-m-button">Events</a></li>
-        <li class="nav-m-item"><a href="photos.html" class="nav-m-button">Photos</a></li>
-        <li class="nav-m-item"><a href="contactus.html" class="nav-m-button">Contact</a></li>
+
+  <!-- Fixed header -->
+  <header class="site-header">
+
+    <!-- Navbar content limited to 1500px -->
+    <nav
+      class="navbar-wrapper"
+      aria-label="Main navigation"
+    >
+
+      <!-- Text-based pub nameplate -->
+      <a
+        href="index.html"
+        class="pub-nameplate"
+        aria-label="Go to the Bridge End Inn homepage"
+      >
+        <span class="pub-nameplate-title">
+          Bridge End Inn
+        </span>
+
+        <span class="pub-nameplate-location">
+          Ruabon · North Wales
+        </span>
+      </a>
+
+
+      <!-- Mobile hamburger menu button -->
+      <button
+        class="mobile-menu-button"
+        type="button"
+        aria-label="Open navigation menu"
+        aria-controls="main-navigation"
+        aria-expanded="false"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+
+      <!-- Navigation links -->
+      <ul class="nav-list" id="main-navigation">
+
+        <li>
+          <a
+            href="index.html"
+            class="nav-link active-nav-link"
+            aria-current="page"
+          >
+            Home
+          </a>
+        </li>
+
+        <li>
+          <a href="events.html" class="nav-link">
+            Events
+          </a>
+        </li>
+
+        <li>
+          <a href="photos.html" class="nav-link">
+            Gallery
+          </a>
+        </li>
+
+        <li>
+          <a href="contact.html" class="nav-link">
+            Contact
+          </a>
+        </li>
+
       </ul>
 
+    </nav>
+
+  </header>
+
+
+  <!-- Main page content -->
+  <main>
+
+    <!-- Hero section -->
+    <section class="hero" aria-labelledby="hero-heading">
+
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <div class="hero-content">
+
+        <!-- Main hero introduction -->
+        <div class="hero-copy">
+
+          <p class="hero-location">
+            Ruabon, North Wales
+          </p>
+
+          <h1 id="hero-heading">
+            Bridge End Inn
+          </h1>
+
+          <p class="hero-subheading">
+            A traditional, family-run real ale pub
+            in the heart of Ruabon.
+          </p>
+
+          <p class="hero-introduction">
+            An ever-changing selection of carefully kept ales,
+            a warm welcome and a place made for good conversation.
+          </p>
+
+          <div class="hero-actions">
+
+            <a
+              href="events.html"
+              class="hero-button hero-button-primary"
+            >
+              View Events
+            </a>
+
+            <a
+              href="contact.html"
+              class="hero-button hero-button-secondary"
+            >
+              Find Us
+            </a>
+
+          </div>
+
+        </div>
+
+
+        <!-- CAMRA recognition -->
+        <aside
+          class="hero-awards"
+          aria-label="CAMRA awards and recognition"
+        >
+
+          <p class="hero-awards-label">
+            CAMRA recognised
+          </p>
+
+          <div class="hero-current-award">
+
+            <span class="hero-current-award-title">
+              Clwyd Pub of the Year
+            </span>
+
+            <span class="hero-current-award-year">
+              Current award
+            </span>
+
+          </div>
+
+          <div class="hero-historic-award">
+
+            <span class="hero-historic-award-title">
+              CAMRA National Pub of the Year
+            </span>
+
+            <span class="hero-historic-award-year">
+              2011
+            </span>
+
+          </div>
+
+        </aside>
+
+      </div>
+
+
+      <!-- Visitor information -->
+      <div class="hero-details">
+
+        <div class="hero-detail">
+          <span class="hero-detail-label">
+            Welcome
+          </span>
+
+          <span class="hero-detail-value">
+            Family-run and dog friendly
+          </span>
+        </div>
+
+        <div class="hero-detail">
+          <span class="hero-detail-label">
+            Outside
+          </span>
+
+          <span class="hero-detail-value">
+            Large beer garden
+          </span>
+        </div>
+
+        <div class="hero-detail">
+          <span class="hero-detail-label">
+            Getting Here
+          </span>
+
+          <span class="hero-detail-value">
+            Near Ruabon railway station
+          </span>
+        </div>
+
+        <div class="hero-detail">
+          <span class="hero-detail-label">
+            Parking
+          </span>
+
+          <span class="hero-detail-value">
+            Rear customer car park
+          </span>
+        </div>
+
+      </div>
+
+    </section>
+    
+    <!-- Family introduction section -->
+    <section
+      class="home-introduction"
+      aria-labelledby="home-introduction-heading"
+    >
+      <div class="home-introduction-wrapper">
+
+        <!-- Portrait image -->
+        <div class="home-introduction-image-wrapper">
+
+          <img
+            src="images/matt-peter.jpg"
+            alt="The McGivern family at the Bridge End Inn"
+            class="home-introduction-image"
+          >
+
+          <div
+            class="home-introduction-image-accent"
+            aria-hidden="true"
+          ></div>
+
+        </div>
+
+
+        <!-- Introduction text -->
+        <div class="home-introduction-content">
+
+          <p class="home-section-label">
+            Welcome
+          </p>
+
+          <h2 id="home-introduction-heading">
+            A family run pub at the heart of Ruabon
+          </h2>
+
+          <p class="home-introduction-lead">
+            The Bridge End Inn is proudly owned and run by the
+            McGivern family, Peter, Gill and their son Matt.
+          </p>
+
+          <p>
+            Together, they have created a warm and welcoming pub
+            where carefully kept real ale, good conversation and
+            a strong sense of community remain at the heart of
+            everything.
+          </p>
+
+          <p>
+            The pub offers a relaxed and traditional atmosphere
+            throughout the year, with open fires and wood burners
+            bringing extra warmth during the colder months.
+          </p>
+
+          <p>
+            To the rear of the pub is a large beer garden with
+            plenty of space to enjoy a drink outside. Dogs are
+            welcome too, making the Bridge End Inn a comfortable
+            place for regulars, visitors and their four legged
+            companions.
+          </p>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Opening times section -->
+    <section
+      class="opening-times"
+      aria-labelledby="opening-times-heading"
+    >
+
+      <div class="opening-times-wrapper">
+
+        <!-- Opening times introduction -->
+        <div class="opening-times-content">
+
+          <p class="home-section-label">
+            Opening Times
+          </p>
+
+          <h2 id="opening-times-heading">
+            Join us for a pint
+          </h2>
+
+          <p class="opening-times-lead">
+            Whether you're calling in for a quiet drink,
+            meeting friends or enjoying one of our guest ales,
+            you'll always receive a warm welcome.
+          </p>
+
+          <p>
+            Please note that our advertised closing times are
+            <strong>last orders</strong>. Customers are welcome
+            to stay a little longer afterwards to finish their
+            drinks in a relaxed atmosphere.
+          </p>
+
+          <p class="opening-times-note">
+            <strong>*</strong>
+            On the <strong>first Tuesday of every month</strong>,
+            the Bridge End Inn hosts its popular Quiz Night. We are open from 5pm to 10:30pm and the <strong>Quiz begins at 8pm</strong>. Other Tuesdays the pub is closed.
+          </p>
+
+        </div>
+
+
+        <!-- Opening times card -->
+        <aside
+          class="opening-times-card"
+          aria-label="Pub opening hours"
+        >
+
+          <div class="opening-time-row">
+
+            <span>Monday</span>
+
+            <span>Closed</span>
+
+          </div>
+
+          <div class="opening-time-row">
+
+            <span>Tuesday*</span>
+
+            <span>Closed</span>
+
+          </div>
+
+          <div class="opening-time-row">
+
+            <span>Wednesday</span>
+
+            <span>5:00pm – 10:00pm</span>
+
+          </div>
+
+          <div class="opening-time-row">
+
+            <span>Thursday</span>
+
+            <span>5:00pm – 10:00pm</span>
+
+          </div>
+
+          <div class="opening-time-row">
+
+            <span>Friday</span>
+
+            <span>3:00pm – 11:00pm</span>
+
+          </div>
+
+          <div class="opening-time-row">
+
+            <span>Saturday</span>
+
+            <span>12 noon – 11:00pm</span>
+
+          </div>
+
+          <div class="opening-time-row">
+
+            <span>Sunday</span>
+
+            <span>12 noon – 9:00pm</span>
+
+          </div>
+
+        </aside>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- Site footer -->
+  <footer class="site-footer">
+
+    <div class="site-footer-main">
+
+      <!-- Pub identity -->
+      <div class="site-footer-brand">
+
+        <a
+          href="index.html"
+          class="site-footer-name"
+          aria-label="Go to the Bridge End Inn homepage"
+        >
+          Bridge End Inn
+        </a>
+
+        <p class="site-footer-location">
+          Ruabon, North Wales
+        </p>
+
+        <p class="site-footer-description">
+          A welcoming family run pub with carefully kept real ale,
+          good conversation and a strong sense of community.
+        </p>
+
+      </div>
+
+
+      <!-- Footer navigation -->
+      <nav
+        class="site-footer-navigation"
+        aria-label="Footer navigation"
+      >
+
+        <p class="site-footer-heading">
+          Explore
+        </p>
+
+        <ul class="site-footer-links">
+
+          <li>
+            <a href="index.html">
+              Home
+            </a>
+          </li>
+
+          <li>
+            <a href="events.html">
+              Events
+            </a>
+          </li>
+
+          <li>
+            <a href="photos.html">
+              Gallery
+            </a>
+          </li>
+
+          <li>
+            <a href="contact.html">
+              Contact
+            </a>
+          </li>
+
+        </ul>
+
+      </nav>
+
+
+      <!-- Visit information -->
+      <div class="site-footer-visit">
+
+        <p class="site-footer-heading">
+          Visit Us
+        </p>
+
+        <p>
+          Bridge End Inn
+        </p>
+
+        <p>
+          Ruabon
+        </p>
+
+        <p>
+          North Wales
+        </p>
+
+        <a
+          href="contact.html"
+          class="site-footer-contact-link"
+        >
+          View contact details and directions
+        </a>
+
+      </div>
+
     </div>
-    <div id="main-title-container">
-      <p class="main-title">Bridge End Inn</p>
-      <p class="main-title">Ruabon</p>
-      <img src="./images/bridge-white1.png" alt="" id="bridge-pic">
-        <p class="info-text top-p paragraph">Nestled in the heart of Ruabon, North Wales, just a stone's throw from the Ruabon train station, The Bridge End Inn is a cozy, rustic, and traditional real ale pub that serves as the beating heart of our local community. Since 2008, the McGivern family—Gill, Peter, and their son Matthew—have been proudly running this beloved establishment, creating a warm and welcoming atmosphere for all who step through our doors.</p>
-        <i class="fa-solid fa-beer-mug-empty"></i>
-        <p class="info-text paragraph">At The Bridge End Inn, we are passionate about real ale. With our very own micro-brewery on-site, Matthew occasionally brews unique, small-batch beers that you can only find at our pub. We’re proud to have been recognized as a former CAMRA National Pub of the Year, and we continue to serve top-quality ales that draw both locals and ale enthusiasts from across the UK.</p>
-        <i class="fa-solid fa-dog"></i>
-        <p class="info-text paragraph">Our large beer garden is the perfect spot to relax and enjoy a pint in the sunshine, and we occasionally host lively events like music nights and celebration parties. We welcome everyone—from families to furry friends—to experience our little corner of Welsh hospitality.</p>
-        <i class="fa-solid fa-dragon"></i>
-        <p class="info-text paragraph">Whether you're a local looking for a friendly spot to unwind or a traveler on the hunt for the best real ale, The Bridge End Inn offers a true taste of tradition and community spirit. Come join us and become a part of our story!</p>
+
+
+    <!-- Footer bottom bar -->
+    <div class="site-footer-bottom">
+
+      <div class="site-footer-bottom-wrapper">
+
+        <p>
+          &copy; 2026 Bridge End Inn
+        </p>
+
+        <p>
+          Family owned and run by the McGivern family
+        </p>
+
+      </div>
+
     </div>
-  </div>
-  <section aria-label="Newest Photos">
-    <div class="carousel" data-carousel>
-      <button class="carousel-button prev" data-carousel-button="prev"><i class="fa-solid fa-chevron-left"></i></button>
-      <button class="carousel-button next" data-carousel-button="next"><i class="fa-solid fa-chevron-right"></i></button>
-      <ul data-slides>
-        <li class="slide" data-active>
-          <img src="./images/ale-pumps.jpg" alt="Pub Image #1">
-        </li>
-        <li class="slide">
-          <img src="./images/wall-sign-1.png" alt="Pub Image #2">
-        </li>
-        <li class="slide">
-          <img src="./images/bottles.jpg" alt="Pub Image #3">
-        </li>
-      </ul>
-    </div>
-  </section>
-  <footer id="footer">
-    <p>&copy 2024; Designed and built by DCM Websites</p>
+
   </footer>
-  
-  <script src="./script.js"></script>
+
 </body>
+
 </html>

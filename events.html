@@ -1,92 +1,471 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Bridge End Inn Ruabon</title>
-  <link rel="icon" type="image/x-icon" href="./images/fav.png?">
-  <link rel="stylesheet" href="./styles.css" />
-  <script src="https://kit.fontawesome.com/2f8825e073.js" crossorigin="anonymous"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Engagement&display=swap" rel="stylesheet">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <meta
+    name="description"
+    content="Upcoming events, live music and special occasions at the Bridge End Inn in Ruabon, North Wales."
+  >
+
+  <title>
+    Events | Bridge End Inn
+  </title>
+
+  <link
+    rel="stylesheet"
+    href="css/styles.css"
+  >
+
 </head>
-<body id="body-about-us">
-  <div class="background-img-container">
-    <img class="background-img" src="./images/wall-sign-1.png" alt="pub background image">
-  </div>
-  <div id="dark-box">
-    <div class="nav-bar-container-vis">
-      <div class="nav-bar">
-        <span class="nav-item"><a class="nav-button" href="index.html"><em>Home</em></a></span>
-        <span class="nav-item"><a class="nav-button" href="events.html"><em>Events</em></a></span>
-        <span class="nav-item"><a class="nav-button" href="photos.html"><em>Photos</em></a></span>
-        <span class="nav-item"><a class="nav-button" href="contactus.html"><em>Contact</em></a></span>
-      </div>
-    </div>
-    <div class="toggle-container">
-      <div class="mobile-nav-toggle" id="mobile-menu">
-        <span class="bar"></span>
-        <span class="bar"></span>
-        <span class="bar"></span>
-      </div>
-    </div> 
-    <div class="mobile-nav-container">
-      <ul class="navbar-m">
-        <li class="nav-m-item"><a href="index.html" class="nav-m-button">Home</a></li>
-        <li class="nav-m-item"><a href="events.html" class="nav-m-button">Events</a></li>
-        <li class="nav-m-item"><a href="photos.html" class="nav-m-button">Photos</a></li>
-        <li class="nav-m-item"><a href="contactus.html" class="nav-m-button">Contact</a></li>
+
+
+<body>
+
+  <!-- Fixed header -->
+  <header class="site-header">
+
+    <!-- Navbar content limited to 1500px -->
+    <nav
+      class="navbar-wrapper"
+      aria-label="Main navigation"
+    >
+
+      <!-- Text-based pub nameplate -->
+      <a
+        href="index.html"
+        class="pub-nameplate"
+        aria-label="Go to the Bridge End Inn homepage"
+      >
+        <span class="pub-nameplate-title">
+          Bridge End Inn
+        </span>
+
+        <span class="pub-nameplate-location">
+          Ruabon · North Wales
+        </span>
+      </a>
+
+
+      <!-- Mobile hamburger menu button -->
+      <button
+        class="mobile-menu-button"
+        type="button"
+        aria-label="Open navigation menu"
+        aria-controls="main-navigation"
+        aria-expanded="false"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+
+      <!-- Navigation links -->
+      <ul class="nav-list" id="main-navigation">
+
+        <li>
+          <a
+            href="index.html"
+            class="nav-link"
+          >
+            Home
+          </a>
+        </li>
+
+        <li>
+          <a
+            href="events.html"
+            class="nav-link active-nav-link"
+            aria-current="page"
+          >
+            Events
+          </a>
+        </li>
+
+        <li>
+          <a
+            href="photos.html"
+            class="nav-link"
+          >
+            Gallery
+          </a>
+        </li>
+
+        <li>
+          <a
+            href="contact.html"
+            class="nav-link"
+          >
+            Contact
+          </a>
+        </li>
+
       </ul>
 
-    </div>
-    <div id="events-container">
-      <h3 class="events-title">Upcoming Events</h3>
-      <p class="event-date"><em></em></p>
-      <p class="event-description">Quiz night is the FIRST TUESDAY of each month! - The upcoming quiz nights are <br> <em class="hours-green">
-        June 3rd<br>
-        July 1st<br>
-        August 5th<br>
-        September 2nd<br>
-        October 7th<br>
-      </em></p>
-      <p class="event-description hours-blue"></p>
+    </nav>
+
+  </header>
 
 
-      <p class="event-date"><em></em></p>
-      <p class="event-description hours"></p>
-      <img class="event-image" src="./photos/graham-wiblin-quiz.jpg" alt="graham wiblin soul and motown event may 25th 3pm">
+  <!-- Main events page content -->
+  <main class="events-page">
 
-      <!--
+    <!-- Events page introduction -->
+    <section
+      class="events-introduction"
+      aria-labelledby="events-page-heading"
+    >
 
-      <div class="events-hours-container">
-        <h3 class="opening-title hours-red">Christmas Opening Hours</h3>
-        <p class="opening-hours bold">Thurs 19th - 4 to 10pm</p>
-        <p class="opening-hours bold">Fri 20th - 2 to 11pm</p>
-        <p class="opening-hours bold">Sat 21st - 12noon to 11pm</p>
-        <p class="opening-hours bold">Sun 22nd - 12noon to 10pm</p>
-        <p class="opening-hours bold">Mon 23rd - 12noon to 9pm</p>
-        <p class="opening-hours bold hours-green">Christmas Eve - 12noon to 11pm</p>
-        <p class="opening-hours bold hours-red">Christmas Day - 12noon to 2pm</p>
-        <p class="opening-hours bold">Boxing Day - 12noon to 11pm</p>
-        <p class="opening-hours bold">Fri 27th - 12noon to 11pm</p>
-        <p class="opening-hours bold">Sat 28th - 12noon to 11pm</p>
-        <p class="opening-hours bold">Sun 29th - 12noon to 11pm</p>
-        <p class="opening-hours bold">Mon 30th - 3 to 10pm</p>
-        <p class="opening-hours bold hours-green">New Years Eve - 12noon to 12.30am</p>
-        <p class="opening-hours bold hours-red">New Years Day - 2 to 9pm</p>
-        <p class="opening-hours bold">Thurs 2nd - 4 to 10pm</p>
+      <div class="events-introduction-inner">
+
+        <p class="events-page-label">
+          What is on
+        </p>
+
+        <h1 id="events-page-heading">
+          Events at the Bridge End Inn
+        </h1>
+
+        <p class="events-page-summary">
+          Find details of upcoming live music, community
+          gatherings and special occasions at the pub.
+        </p>
+
       </div>
-      -->
-    </div>
-    
 
-  </div>
-  <footer id="footer">
-    <p>&copy 2024; Designed and built by DCM Websites</p>
+    </section>
+
+
+    <!-- Events content area -->
+    <section
+      class="events-content"
+      aria-labelledby="upcoming-events-heading"
+    >
+
+      <div class="events-content-inner">
+
+        <!-- Events section heading -->
+        <div class="events-content-heading">
+
+          <p class="events-section-label">
+            Upcoming entertainment
+          </p>
+
+          <h2 id="upcoming-events-heading">
+            Dates for your diary
+          </h2>
+
+          <p>
+            Take a look at the entertainment and special events
+            coming up at the Bridge End Inn.
+          </p>
+
+        </div>
+
+
+        <!-- Event cards -->
+        <div class="events-card-grid">
+
+        <!-- Event card -->
+        <article class="event-card">
+
+          <div class="event-card-image-wrapper">
+
+            <!-- Recommended image size: 1200 × 750 (16:10 ratio) -->
+
+            <img
+              src="images/events/can-can-band.jpg"
+              alt="Can Can Band performing live"
+              class="event-card-image"
+            >
+
+          </div>
+
+          <div class="event-card-content">
+
+            <div class="event-card-meta">
+
+              <p class="event-card-date">
+                Saturday 4th July 2026
+              </p>
+
+              <p class="event-card-time">
+                Starting at 4:00pm
+              </p>
+
+            </div>
+
+            <h3>
+              Can Can Band
+            </h3>
+
+            <p class="event-card-description">
+              Playing continental background jazz music in a relaxed
+              afternoon setting.
+            </p>
+
+          </div>
+
+        </article>
+
+
+
+        <!-- Event card -->
+        <article class="event-card">
+
+          <div class="event-card-image-wrapper">
+
+            <img
+              src="images/events/the-river-stones.jpg"
+              alt="The River Stones performing live"
+              class="event-card-image"
+            >
+
+          </div>
+
+          <div class="event-card-content">
+
+            <div class="event-card-meta">
+
+              <p class="event-card-date">
+                Friday 17th July 2026
+              </p>
+
+              <p class="event-card-time">
+                Starting at 8:00pm
+              </p>
+
+            </div>
+
+            <h3>
+              The River Stones
+            </h3>
+
+            <p class="event-card-description">
+              An evening of acoustic folk, familiar favourites and
+              relaxed live music.
+            </p>
+
+          </div>
+
+        </article>
+
+
+
+        <!-- Event card -->
+        <article class="event-card">
+
+          <div class="event-card-image-wrapper">
+
+            <img
+              src="images/events/ruabon-rhythm-club.jpg"
+              alt="Ruabon Rhythm Club performing live"
+              class="event-card-image"
+            >
+
+          </div>
+
+          <div class="event-card-content">
+
+            <div class="event-card-meta">
+
+              <p class="event-card-date">
+                Sunday 2nd August 2026
+              </p>
+
+              <p class="event-card-time">
+                Starting at 3:00pm
+              </p>
+
+            </div>
+
+            <h3>
+              Ruabon Rhythm Club
+            </h3>
+
+            <p class="event-card-description">
+              A lively afternoon of blues, soul and classic rhythm
+              and blues.
+            </p>
+
+          </div>
+
+        </article>
+
+        </div>
+
+
+        <!--
+          No events message
+
+          When no entertainment is currently scheduled:
+
+          1. Comment out the events-card-grid section above.
+          2. Remove the comment marks surrounding this block.
+        -->
+
+        <!--
+
+        <div class="events-empty-message">
+
+          <p class="events-empty-label">
+            More dates coming soon
+          </p>
+
+          <h2>
+            No entertainment is currently scheduled
+          </h2>
+
+          <p>
+            There are no upcoming events to announce at the moment,
+            but please check back soon for details of future live music
+            and special occasions at the Bridge End Inn.
+          </p>
+
+        </div>
+
+        -->
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- Site footer -->
+  <footer class="site-footer">
+
+    <div class="site-footer-main">
+
+      <!-- Pub identity -->
+      <div class="site-footer-brand">
+
+        <a
+          href="index.html"
+          class="site-footer-name"
+          aria-label="Go to the Bridge End Inn homepage"
+        >
+          Bridge End Inn
+        </a>
+
+        <p class="site-footer-location">
+          Ruabon, North Wales
+        </p>
+
+        <p class="site-footer-description">
+          A welcoming family run pub with carefully kept real ale,
+          good conversation and a strong sense of community.
+        </p>
+
+      </div>
+
+
+      <!-- Footer navigation -->
+      <nav
+        class="site-footer-navigation"
+        aria-label="Footer navigation"
+      >
+
+        <p class="site-footer-heading">
+          Explore
+        </p>
+
+        <ul class="site-footer-links">
+
+          <li>
+            <a href="index.html">
+              Home
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="events.html"
+              aria-current="page"
+            >
+              Events
+            </a>
+          </li>
+
+          <li>
+            <a href="photos.html">
+              Gallery
+            </a>
+          </li>
+
+          <li>
+            <a href="contact.html">
+              Contact
+            </a>
+          </li>
+
+        </ul>
+
+      </nav>
+
+
+      <!-- Visit information -->
+      <div class="site-footer-visit">
+
+        <p class="site-footer-heading">
+          Visit Us
+        </p>
+
+        <p>
+          Bridge End Inn
+        </p>
+
+        <p>
+          Ruabon
+        </p>
+
+        <p>
+          North Wales
+        </p>
+
+        <a
+          href="contact.html"
+          class="site-footer-contact-link"
+        >
+          View contact details and directions
+        </a>
+
+      </div>
+
+    </div>
+
+
+    <!-- Footer bottom bar -->
+    <div class="site-footer-bottom">
+
+      <div class="site-footer-bottom-wrapper">
+
+        <p>
+          &copy; 2026 Bridge End Inn
+        </p>
+
+        <p>
+          Family owned and run by the McGivern family
+        </p>
+
+      </div>
+
+    </div>
+
   </footer>
 
-  
-  <script src="./script.js"></script>
+
+  <script src="script.js"></script>
+
 </body>
+
 </html>

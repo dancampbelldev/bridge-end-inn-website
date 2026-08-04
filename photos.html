@@ -1,65 +1,498 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Bridge End Inn Ruabon</title>
-  <link rel="icon" type="image/x-icon" href="./images/fav.png?">
-  <link rel="stylesheet" href="./styles.css" />
-  <script src="https://kit.fontawesome.com/2f8825e073.js" crossorigin="anonymous"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Engagement&display=swap" rel="stylesheet">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <meta
+    name="description"
+    content="View photographs from the Bridge End Inn in Ruabon, including the pub, events and local community."
+  >
+
+  <title>
+    Gallery | Bridge End Inn
+  </title>
+
+  <link
+    rel="stylesheet"
+    href="css/styles.css"
+  >
+
 </head>
-<body id="body-about-us">
-  <div class="background-img-container">
-    <img class="background-img" src="./images/pints.jpg" alt="pub background image">
-  </div>
-  <div id="dark-box">
-    <div class="nav-bar-container-vis">
-      <div class="nav-bar">
-        <span class="nav-item"><a class="nav-button" href="index.html"><em>Home</em></a></span>
-        <span class="nav-item"><a class="nav-button" href="events.html"><em>Events</em></a></span>
-        <span class="nav-item"><a class="nav-button" href="photos.html"><em>Photos</em></a></span>
-        <span class="nav-item"><a class="nav-button" href="contactus.html"><em>Contact</em></a></span>
-      </div>
-    </div>
-    <div class="toggle-container">
-      <div class="mobile-nav-toggle" id="mobile-menu">
-        <span class="bar"></span>
-        <span class="bar"></span>
-        <span class="bar"></span>
-      </div>
-    </div> 
-    <div class="mobile-nav-container">
-      <ul class="navbar-m">
-        <li class="nav-m-item"><a href="index.html" class="nav-m-button">Home</a></li>
-        <li class="nav-m-item"><a href="events.html" class="nav-m-button">Events</a></li>
-        <li class="nav-m-item"><a href="photos.html" class="nav-m-button">Photos</a></li>
-        <li class="nav-m-item"><a href="contactus.html" class="nav-m-button">Contact</a></li>
+
+
+<body>
+
+  <!-- Fixed header -->
+  <header class="site-header">
+
+    <!-- Navbar content limited to 1500px -->
+    <nav
+      class="navbar-wrapper"
+      aria-label="Main navigation"
+    >
+
+      <!-- Text-based pub nameplate -->
+      <a
+        href="index.html"
+        class="pub-nameplate"
+        aria-label="Go to the Bridge End Inn homepage"
+      >
+        <span class="pub-nameplate-title">
+          Bridge End Inn
+        </span>
+
+        <span class="pub-nameplate-location">
+          Ruabon · North Wales
+        </span>
+      </a>
+
+
+      <!-- Mobile hamburger menu button -->
+      <button
+        class="mobile-menu-button"
+        type="button"
+        aria-label="Open navigation menu"
+        aria-controls="main-navigation"
+        aria-expanded="false"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+
+      <!-- Navigation links -->
+      <ul class="nav-list" id="main-navigation">
+
+        <li>
+          <a
+            href="index.html"
+            class="nav-link"
+          >
+            Home
+          </a>
+        </li>
+
+        <li>
+          <a
+            href="events.html"
+            class="nav-link"
+          >
+            Events
+          </a>
+        </li>
+
+        <li>
+          <a
+            href="photos.html"
+            class="nav-link active-nav-link"
+            aria-current="page"
+          >
+            Gallery
+          </a>
+        </li>
+
+        <li>
+          <a
+            href="contact.html"
+            class="nav-link"
+          >
+            Contact
+          </a>
+        </li>
+
       </ul>
 
-    </div>
-    <div id="photos-section">
-      <h3 class="photos-title">Memories at the Bridge End Inn</h3>
-      <div class="photos-container">
-        <div class="image"><img src="./photos/WillowHill1.jpg" alt=""></div>
-        <div class="image"><img src="./photos/Customers1.jpg" alt=""></div>
-        <div class="image"><img src="./photos/Jammers2.jpg" alt=""></div>        
-        <div class="image"><img src="./photos/SnowPub1.jpg" alt=""></div>
+    </nav>
+
+  </header>
+
+
+  <!-- Main gallery page content -->
+  <main class="gallery-page">
+
+    <!-- Gallery page introduction -->
+    <section
+      class="gallery-introduction"
+      aria-labelledby="gallery-page-heading"
+    >
+
+      <div class="gallery-introduction-inner">
+
+        <p class="gallery-page-label">
+          Life at the pub
+        </p>
+
+        <h1 id="gallery-page-heading">
+          Gallery
+        </h1>
+
+        <p class="gallery-page-summary">
+          A collection of photographs from the Bridge End Inn,
+          including the pub, visiting performers and moments
+          shared with our local community.
+        </p>
+
       </div>
 
-      <div class="popup-image">
-        <span>&times;</span>
-        <img src="" alt="Photo of good times at the Bridge End">
+    </section>
+
+
+    <!-- Gallery content -->
+    <section
+      class="gallery-content"
+      aria-labelledby="gallery-images-heading"
+    >
+
+      <div class="gallery-content-inner">
+
+        <!-- Gallery section heading -->
+        <div class="gallery-content-heading">
+
+          <p class="gallery-section-label">
+            The Bridge End Inn
+          </p>
+
+          <h2 id="gallery-images-heading">
+            A look around
+          </h2>
+
+          <p>
+            Select any photograph to view a larger version.
+          </p>
+
+        </div>
+
+
+        <!--
+          Gallery grid
+
+          To add another image, copy and paste one complete
+          <figure class="gallery-item"> block below.
+
+          The JavaScript automatically uses the image source,
+          alternative text and caption when opening the lightbox.
+        -->
+        <div class="gallery-grid">
+
+
+          <!-- Gallery item -->
+          <figure class="gallery-item">
+
+            <figcaption class="gallery-item-caption">
+              The Bridge End Inn
+            </figcaption>
+
+            <button
+              class="gallery-image-button"
+              type="button"
+              aria-label="View a larger image of the Bridge End Inn"
+            >
+
+              <!--
+                Recommended gallery image:
+                1200 × 900 pixels
+                4:3 landscape aspect ratio
+
+                Images with this ratio will display consistently
+                throughout the gallery without excessive cropping.
+              -->
+
+              <img
+                src="images/gallery/bridge-end-front.jpg"
+                alt="Exterior of the Bridge End Inn in Ruabon"
+                class="gallery-image"
+                loading="lazy"
+              >
+
+            </button>
+
+          </figure>
+
+
+          <!-- Gallery item -->
+          <figure class="gallery-item">
+
+            <figcaption class="gallery-item-caption">
+              Sunny beer garden
+            </figcaption>
+
+            <button
+              class="gallery-image-button"
+              type="button"
+              aria-label="View a larger image of the inside of the pub"
+            >
+
+              <!--
+                Recommended gallery image:
+                1200 × 900 pixels
+                4:3 landscape aspect ratio
+              -->
+
+              <img
+                src="images/gallery/beer-garden-1.jpg"
+                alt="The welcoming interior of the Bridge End Inn"
+                class="gallery-image"
+                loading="lazy"
+              >
+
+            </button>
+
+          </figure>
+
+
+          <!-- Gallery item -->
+          <!--
+          <figure class="gallery-item">
+
+            <figcaption class="gallery-item-caption">
+              Live music at the Bridge End
+            </figcaption>
+
+            <button
+              class="gallery-image-button"
+              type="button"
+              aria-label="View a larger image of live music at the Bridge End Inn"
+            >
+          -->
+
+              <!--
+                Recommended gallery image:
+                1200 × 900 pixels
+                4:3 landscape aspect ratio
+              -->
+
+          <!--
+              <img
+                src="images/gallery/live-music.jpg"
+                alt="Musicians performing live at the Bridge End Inn"
+                class="gallery-image"
+                loading="lazy"
+              >
+
+            </button>
+
+          </figure>
+          -->
+
+          <!--
+            COPY-AND-PASTE GALLERY ITEM TEMPLATE
+
+            <figure class="gallery-item">
+
+              <figcaption class="gallery-item-caption">
+                Your caption
+              </figcaption>
+
+              <button
+                class="gallery-image-button"
+                type="button"
+                aria-label="View a larger image of your description"
+              >
+
+                <img
+                  src="images/gallery/your-image.jpg"
+                  alt="A useful description of the image"
+                  class="gallery-image"
+                  loading="lazy"
+                >
+
+              </button>
+
+            </figure>
+          -->
+
+
+        </div>
+
       </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- Gallery lightbox -->
+  <div
+    class="gallery-lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="gallery-lightbox-caption"
+    aria-hidden="true"
+  >
+
+    <!-- Dimmed background and close area -->
+    <button
+      class="gallery-lightbox-background"
+      type="button"
+      aria-label="Close enlarged image"
+      tabindex="-1"
+    ></button>
+
+
+    <!-- Lightbox image container -->
+    <div class="gallery-lightbox-content">
+
+      <button
+        class="gallery-lightbox-close"
+        type="button"
+        aria-label="Close enlarged image"
+      >
+        <span aria-hidden="true">
+          &times;
+        </span>
+      </button>
+
+      <img
+        src=""
+        alt=""
+        class="gallery-lightbox-image"
+      >
+
+      <p
+        class="gallery-lightbox-caption"
+        id="gallery-lightbox-caption"
+      ></p>
+
     </div>
+
   </div>
-  <footer id="footer">
-    <p>&copy 2024; Designed and built by DCM Websites</p>
+
+
+  <!-- Site footer -->
+  <footer class="site-footer">
+
+    <div class="site-footer-main">
+
+      <!-- Pub identity -->
+      <div class="site-footer-brand">
+
+        <a
+          href="index.html"
+          class="site-footer-name"
+          aria-label="Go to the Bridge End Inn homepage"
+        >
+          Bridge End Inn
+        </a>
+
+        <p class="site-footer-location">
+          Ruabon, North Wales
+        </p>
+
+        <p class="site-footer-description">
+          A welcoming family run pub with carefully kept real ale,
+          good conversation and a strong sense of community.
+        </p>
+
+      </div>
+
+
+      <!-- Footer navigation -->
+      <nav
+        class="site-footer-navigation"
+        aria-label="Footer navigation"
+      >
+
+        <p class="site-footer-heading">
+          Explore
+        </p>
+
+        <ul class="site-footer-links">
+
+          <li>
+            <a href="index.html">
+              Home
+            </a>
+          </li>
+
+          <li>
+            <a href="events.html">
+              Events
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="photos.html"
+              aria-current="page"
+            >
+              Gallery
+            </a>
+          </li>
+
+          <li>
+            <a href="contact.html">
+              Contact
+            </a>
+          </li>
+
+        </ul>
+
+      </nav>
+
+
+      <!-- Visit information -->
+      <div class="site-footer-visit">
+
+        <p class="site-footer-heading">
+          Visit Us
+        </p>
+
+        <p>
+          Bridge End Inn
+        </p>
+
+        <p>
+          Ruabon
+        </p>
+
+        <p>
+          North Wales
+        </p>
+
+        <a
+          href="contact.html"
+          class="site-footer-contact-link"
+        >
+          View contact details and directions
+        </a>
+
+      </div>
+
+    </div>
+
+
+    <!-- Footer bottom bar -->
+    <div class="site-footer-bottom">
+
+      <div class="site-footer-bottom-wrapper">
+
+        <p>
+          &copy; 2026 Bridge End Inn
+        </p>
+
+        <p>
+          Family owned and run by the McGivern family
+        </p>
+
+      </div>
+
+    </div>
+
   </footer>
 
-  
-  <script src="./script.js"></script>
+
+  <script src="script.js"></script>
+
 </body>
+
 </html>
+

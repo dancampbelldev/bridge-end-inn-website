@@ -1,0 +1,142 @@
+/* Google fonts --------------------------------------------- */
+
+@import url(
+  "https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Source+Sans+3:wght@400;500;600;700&display=swap"
+);
+
+
+/* Variables ------------------------------------------------ */
+
+:root {
+  --navbar-height: 80px;
+  --page-max-width: 1500px;
+
+  /* Typography */
+
+  --font-heading:
+    "Fraunces",
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  --font-body:
+    "Source Sans 3",
+    Arial,
+    Helvetica,
+    sans-serif;
+
+  /* Main colour palette */
+
+  --colour-oak-dark: #241a12;
+  --colour-oak: #4b3524;
+  --colour-oak-light: #73543c;
+
+  --colour-ale: #c58a32;
+  --colour-ale-light: #e2b765;
+
+  --colour-cream: #f4eddf;
+  --colour-cream-dark: #dfd1b9;
+
+  --colour-green: #354735;
+
+  --colour-text-dark: #211b16;
+  --colour-text-light: #fffaf1;
+
+  --bg-page: #d9c8af;
+}
+
+
+/* Reset ---------------------------------------------------- */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  width: 100%;
+  min-height: 100%;
+
+  scroll-behavior: smooth;
+}
+
+body {
+  width: 100%;
+  min-height: 100%;
+
+  padding-top: var(--navbar-height);
+
+  font-family: var(--font-body);
+
+  color: var(--colour-text-dark);
+
+  background-color: var(--bg-page);
+
+  overflow-x: hidden;
+}
+
+img {
+  display: block;
+
+  max-width: 100%;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  color: inherit;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+
+/* Main page container -------------------------------------- */
+
+.page-wrapper {
+  position: relative;
+  z-index: 1;
+
+  width: 100%;
+  max-width: var(--page-max-width);
+
+  margin: 0 auto;
+
+  background-color: transparent;
+}
+
+
+/* Mobile variables ----------------------------------------- */
+
+@media only screen and (max-width: 600px) {
+  :root {
+    --navbar-height: 70px;
+  }
+}
+
+
+/* Anchor offset for fixed navigation ----------------------- */
+
+section[id] {
+  scroll-margin-top:
+    calc(var(--navbar-height) + 1rem);
+}
+
+
+/* Reduced motion ------------------------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

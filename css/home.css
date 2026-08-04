@@ -1,0 +1,550 @@
+/* Home introduction section ------------------------------- */
+
+.home-introduction {
+  position: relative;
+
+  width: 100%;
+
+  padding:
+    clamp(4.5rem, 9vw, 8rem)
+    clamp(1.25rem, 5vw, 5rem);
+
+  color: var(--colour-text-dark);
+
+  background:
+    linear-gradient(
+      135deg,
+      #c5ad8e 0%,
+      #d1bda1 52%,
+      #bfa586 100%
+    );
+
+  overflow: hidden;
+}
+
+
+/* Subtle background texture -------------------------------- */
+
+.home-introduction::before {
+  content: "";
+
+  position: absolute;
+
+  top: -190px;
+  right: -170px;
+
+  width: 430px;
+  height: 430px;
+
+  border:
+    1px solid rgba(75, 53, 36, 0.16);
+
+  border-radius: 50%;
+
+  pointer-events: none;
+}
+
+.home-introduction::after {
+  content: "";
+
+  position: absolute;
+
+  bottom: -240px;
+  left: -210px;
+
+  width: 520px;
+  height: 520px;
+
+  border:
+    1px solid rgba(75, 53, 36, 0.12);
+
+  border-radius: 50%;
+
+  pointer-events: none;
+}
+
+
+/* Main layout ---------------------------------------------- */
+
+.home-introduction-wrapper {
+  position: relative;
+  z-index: 1;
+
+  width: 100%;
+  max-width: 1250px;
+
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns:
+    minmax(280px, 0.78fr)
+    minmax(0, 1.22fr);
+
+  align-items: center;
+
+  gap:
+    clamp(3rem, 7vw, 7rem);
+}
+
+
+/* Portrait image ------------------------------------------- */
+
+.home-introduction-image-wrapper {
+  position: relative;
+
+  width: min(100%, 430px);
+
+  justify-self: start;
+
+  padding:
+    0
+    clamp(0.75rem, 2vw, 1.4rem)
+    clamp(0.75rem, 2vw, 1.4rem)
+    0;
+}
+
+.home-introduction-image {
+  position: relative;
+  z-index: 2;
+
+  width: 100%;
+  aspect-ratio: 4 / 5;
+
+  object-fit: cover;
+  object-position: center;
+
+  border-radius: 2px;
+
+  box-shadow:
+    0 24px 48px rgba(44, 31, 21, 0.28);
+}
+
+
+/* Offset colour block behind the portrait */
+
+.home-introduction-image-accent {
+  position: absolute;
+  z-index: 1;
+
+  right: 0;
+  bottom: 0;
+
+  width: calc(100% - 1.2rem);
+  height: calc(100% - 1.2rem);
+
+  background-color: #77583f;
+
+  border-radius: 2px;
+}
+
+
+/* Introduction content ------------------------------------- */
+
+.home-introduction-content {
+  max-width: 700px;
+}
+
+.home-section-label {
+  margin-bottom: 0.9rem;
+
+  color: #6e4321;
+
+  font-family: var(--font-body);
+
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.home-introduction h2 {
+  max-width: 670px;
+
+  color: #302117;
+
+  font-family: var(--font-heading);
+
+  font-size:
+    clamp(2.7rem, 5vw, 4.65rem);
+
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  line-height: 1;
+
+  text-wrap: balance;
+}
+
+.home-introduction-content > p {
+  max-width: 670px;
+
+  margin-top: 1.1rem;
+
+  color: rgba(42, 30, 21, 0.82);
+
+  font-family: var(--font-body);
+
+  font-size:
+    clamp(1rem, 1.4vw, 1.08rem);
+
+  line-height: 1.75;
+}
+
+.home-introduction-content
+  .home-introduction-lead {
+  margin-top: 1.7rem;
+
+  color: #513925;
+
+  font-family: var(--font-heading);
+
+  font-size:
+    clamp(1.3rem, 2.4vw, 1.7rem);
+
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.4;
+}
+
+
+/* Tablet --------------------------------------------------- */
+
+@media only screen and (max-width: 900px) {
+  .home-introduction-wrapper {
+    grid-template-columns:
+      minmax(230px, 0.75fr)
+      minmax(0, 1.25fr);
+
+    gap: 3rem;
+  }
+
+  .home-introduction h2 {
+    font-size:
+      clamp(2.6rem, 6vw, 3.8rem);
+  }
+}
+
+
+/* Mobile --------------------------------------------------- */
+
+@media only screen and (max-width: 700px) {
+  .home-introduction {
+    padding:
+      4rem
+      1.25rem;
+
+    background:
+      linear-gradient(
+        145deg,
+        #c3aa8b 0%,
+        #ceb99d 55%,
+        #bca182 100%
+      );
+  }
+
+  .home-introduction-wrapper {
+    grid-template-columns: 1fr;
+
+    gap: 3rem;
+  }
+
+  .home-introduction-image-wrapper {
+    width: min(100%, 390px);
+
+    justify-self: center;
+  }
+
+  .home-introduction-content {
+    max-width: none;
+  }
+
+  .home-introduction h2 {
+    font-size:
+      clamp(2.55rem, 11vw, 3.7rem);
+
+    line-height: 1;
+  }
+
+  .home-introduction-content
+    .home-introduction-lead {
+    font-size: 1.35rem;
+  }
+}
+
+
+/* Small mobile --------------------------------------------- */
+
+@media only screen and (max-width: 420px) {
+  .home-introduction {
+    padding:
+      3.5rem
+      1rem;
+  }
+
+  .home-introduction-image-wrapper {
+    padding:
+      0
+      0.75rem
+      0.75rem
+      0;
+  }
+
+  .home-introduction h2 {
+    font-size:
+      clamp(2.3rem, 11vw, 2.9rem);
+  }
+
+  .home-introduction-content > p {
+    font-size: 0.98rem;
+    line-height: 1.7;
+  }
+}
+
+/* Opening times section ------------------------------------ */
+
+.opening-times {
+  position: relative;
+
+  width: 100%;
+
+  padding:
+    clamp(4.5rem, 9vw, 8rem)
+    clamp(1.25rem, 5vw, 5rem);
+
+  color: var(--colour-text-light);
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(40, 26, 18, 0.98) 0%,
+      rgba(61, 41, 27, 0.97) 55%,
+      rgba(81, 55, 38, 0.96) 100%
+    );
+
+  overflow: hidden;
+}
+
+
+/* Decorative circles --------------------------------------- */
+
+.opening-times::before {
+  content: "";
+
+  position: absolute;
+
+  top: -180px;
+  right: -170px;
+
+  width: 420px;
+  height: 420px;
+
+  border:
+    1px solid rgba(226, 183, 101, 0.14);
+
+  border-radius: 50%;
+
+  pointer-events: none;
+}
+
+.opening-times::after {
+  content: "";
+
+  position: absolute;
+
+  bottom: -240px;
+  left: -220px;
+
+  width: 520px;
+  height: 520px;
+
+  border:
+    1px solid rgba(226, 183, 101, 0.08);
+
+  border-radius: 50%;
+
+  pointer-events: none;
+}
+
+
+/* Main layout ---------------------------------------------- */
+
+.opening-times-wrapper {
+  position: relative;
+  z-index: 1;
+
+  width: 100%;
+  max-width: 1250px;
+
+  margin: 0 auto;
+
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1.1fr)
+    minmax(320px, 0.9fr);
+
+  gap:
+    clamp(2rem, 5vw, 5rem);
+
+  align-items: center;
+}
+
+
+/* Left content --------------------------------------------- */
+
+.opening-times-content h2 {
+  max-width: 650px;
+
+  color: var(--colour-text-light);
+
+  font-family: var(--font-heading);
+
+  font-size:
+    clamp(2.7rem, 5vw, 4.4rem);
+
+  font-weight: 700;
+
+  letter-spacing: -0.035em;
+
+  line-height: 1;
+}
+
+.opening-times-content p {
+  max-width: 620px;
+
+  margin-top: 1.2rem;
+
+  color: rgba(255, 250, 241, 0.78);
+
+  font-size:
+    clamp(1rem, 1.4vw, 1.08rem);
+
+  line-height: 1.75;
+}
+
+.opening-times-lead {
+  color: #f0d9aa !important;
+
+  font-family: var(--font-heading);
+
+  font-size:
+    clamp(1.3rem, 2.3vw, 1.7rem);
+
+  font-weight: 600;
+
+  letter-spacing: -0.01em;
+}
+
+.opening-times-note {
+  margin-top: 2rem;
+}
+
+
+/* Opening times card --------------------------------------- */
+
+.opening-times-card {
+  padding:
+    clamp(1.5rem, 3vw, 2rem);
+
+  background:
+    rgba(255,255,255,0.05);
+
+  border:
+    1px solid rgba(226,183,101,0.18);
+
+  backdrop-filter: blur(4px);
+
+  box-shadow:
+    0 22px 44px rgba(0,0,0,0.25);
+}
+
+
+/* Individual row ------------------------------------------- */
+
+.opening-time-row {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  gap: 1rem;
+
+  padding: 1rem 0;
+
+  border-bottom:
+    1px solid rgba(255,255,255,0.08);
+}
+
+.opening-time-row:last-child {
+  border-bottom: none;
+}
+
+.opening-time-row span:first-child {
+  color: #f2dba8;
+
+  font-weight: 700;
+
+  letter-spacing: 0.03em;
+}
+
+.opening-time-row span:last-child {
+  color: rgba(255,250,241,0.86);
+
+  text-align: right;
+}
+
+
+/* Tablet --------------------------------------------------- */
+
+@media only screen and (max-width:900px) {
+
+  .opening-times-wrapper {
+    grid-template-columns: 1fr;
+
+    gap: 3rem;
+  }
+
+}
+
+
+/* Mobile --------------------------------------------------- */
+
+@media only screen and (max-width:700px) {
+
+  .opening-times {
+    padding:
+      4rem
+      1.25rem;
+  }
+
+  .opening-time-row {
+    font-size: 0.96rem;
+  }
+
+}
+
+
+/* Small mobile --------------------------------------------- */
+
+@media only screen and (max-width:420px) {
+
+  .opening-times {
+    padding:
+      3.5rem
+      1rem;
+  }
+
+  .opening-time-row {
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    gap: 0.35rem;
+  }
+
+  .opening-time-row span:last-child {
+    text-align: left;
+  }
+
+}
